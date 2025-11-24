@@ -1,6 +1,6 @@
-# Effect CLI Application Template
+# Tooling built in Effect-TS
 
-This template provides a solid foundation for building scalable and maintainable command-line applications with Effect.
+Some useful tools, written as needed, written in TypeScript. Mostly used as a way to learn Effect-TS.
 
 It is configured to use Bun as the package manager and runtime.
 
@@ -13,6 +13,8 @@ To execute a file with `tsx`:
 ```sh
 bunx tsx ./path/to/the/file.ts
 ```
+
+Corresponding tasks are also added to `package.json`.
 
 ## Operations
 

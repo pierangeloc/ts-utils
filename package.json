@@ -2,7 +2,7 @@
   "name": "@template/cli",
   "version": "0.0.0",
   "type": "module",
-  "packageManager": "pnpm@10.14.0",
+  "packageManager": "bun@1.1.38",
   "license": "MIT",
   "description": "A basic Effect CLI application",
   "repository": {
@@ -14,19 +14,20 @@
     "directory": "dist"
   },
   "scripts": {
-    "build": "tsup && pnpm copy-package-json",
-    "build:ts": "tsup",
-    "clean": "rimraf dist/*",
-    "check": "tsc -b tsconfig.json",
-    "test": "vitest run",
-    "coverage": "vitest run --coverage",
-    "copy-package-json": "tsx scripts/copy-package-json.ts"
+    "cmd": "bun run ./src/bin.ts",
+    "build": "bun run build:ts && bun run copy-package-json",
+    "build:ts": "bunx tsup",
+    "clean": "bunx rimraf dist/*",
+    "check": "bunx tsc -b tsconfig.json",
+    "test": "bunx vitest run",
+    "coverage": "bunx vitest run --coverage",
+    "copy-package-json": "bunx tsx scripts/copy-package-json.ts"
   },
   "devDependencies": {
     "@effect/cli": "^0.69.0",
     "@effect/language-service": "latest",
-    "@effect/platform": "^0.90.3",
-    "@effect/platform-node": "^0.96.0",
+    "@effect/platform": "^0.93.3",
+    "@effect/platform-bun": "^0.84.0",
     "@effect/vitest": "^0.25.1",
     "@types/node": "^22.5.2",
     "effect": "^3.17.7",

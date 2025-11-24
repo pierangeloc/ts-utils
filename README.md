@@ -1,15 +1,17 @@
 # Effect CLI Application Template
 
-This template provides a solid foundation for building scalable and maintainable command-line applications with Effect. 
+This template provides a solid foundation for building scalable and maintainable command-line applications with Effect.
+
+It is configured to use Bun as the package manager and runtime.
 
 ## Running Code
 
-This template leverages [tsx](https://tsx.is) to allow execution of TypeScript files via NodeJS as if they were written in plain JavaScript.
+You can run TypeScript files using Bun and `tsx` via `bunx`.
 
 To execute a file with `tsx`:
 
 ```sh
-pnpm tsx ./path/to/the/file.ts
+bunx tsx ./path/to/the/file.ts
 ```
 
 ## Operations
@@ -19,7 +21,7 @@ pnpm tsx ./path/to/the/file.ts
 To build the package:
 
 ```sh
-pnpm build
+bun run build
 ```
 
 **Testing**
@@ -27,6 +29,6 @@ pnpm build
 To test the package:
 
 ```sh
-pnpm test
+bun run test
 ```
 
